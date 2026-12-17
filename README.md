@@ -1,6 +1,6 @@
 # WWE 2K16 PS4 Save Reverse Engineering
 
-![Platform](https://img.shields.io/badge/platform-PS4-blue) ![Checksum](https://img.shields.io/badge/checksum-verified-green) ![Roster](https://img.shields.io/badge/full_roster-research_in_progress-orange)
+[![Checksum Validation](https://github.com/unleashf5-cmd/WWE2K16-PS4-Save-Reverse-Engineering/actions/workflows/tests.yml/badge.svg)](https://github.com/unleashf5-cmd/WWE2K16-PS4-Save-Reverse-Engineering/actions/workflows/tests.yml)![Platform](https://img.shields.io/badge/platform-PS4-blue) ![Checksum](https://img.shields.io/badge/checksum-verified-green) ![Roster](https://img.shields.io/badge/full_roster-research_in_progress-orange)
 
 Independent research into the decrypted save format of WWE 2K16, PS4 title **CUSA02693**, patch **1.05**.
 
