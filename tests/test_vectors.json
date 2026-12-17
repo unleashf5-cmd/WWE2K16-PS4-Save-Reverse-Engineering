@@ -1,0 +1,22 @@
+[
+  {
+    "input_hex": "",
+    "digest_le_hex": "622c207bfb76ddd3"
+  },
+  {
+    "input_hex": "61",
+    "digest_le_hex": "95eebfb0d15ca5b2"
+  },
+  {
+    "input_hex": "3132333435363738",
+    "digest_le_hex": "cef254e45ba2bf36"
+  },
+  {
+    "input_hex": "313233343536373839",
+    "digest_le_hex": "31c91a6a3b109f51"
+  },
+  {
+    "input_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "digest_le_hex": "de91a25ebc04d789"
+  }
+]
